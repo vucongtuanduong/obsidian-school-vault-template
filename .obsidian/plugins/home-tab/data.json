@@ -1,0 +1,54 @@
+{
+  "logoType": "default",
+  "logo": {
+    "lucideIcon": "",
+    "imagePath": "",
+    "imageLink": ""
+  },
+  "logoScale": 1.2,
+  "iconColorType": "default",
+  "wordmark": "Obsidian",
+  "customFont": "interfaceFont",
+  "fontSize": "4em",
+  "fontColorType": "default",
+  "fontWeight": 600,
+  "maxResults": 5,
+  "showbookmarkedFiles": true,
+  "showRecentFiles": false,
+  "maxRecentFiles": 5,
+  "storeRecentFile": true,
+  "showPath": true,
+  "selectionHighlight": "default",
+  "showShortcuts": true,
+  "markdownOnly": false,
+  "unresolvedLinks": false,
+  "recentFilesStore": [
+    {
+      "filepath": "z_archive/Archived To-Do.md",
+      "timestamp": 1776664302651
+    }
+  ],
+  "bookmarkedFileStore": [
+    {
+      "filepath": "homepage.md"
+    },
+    {
+      "filepath": "2026 TO-DO/2026 TO-DO.md"
+    },
+    {
+      "filepath": "Homepage explanation.md"
+    },
+    {
+      "filepath": "006 z_daily notes/Mon, Apr 20th, 2026.md"
+    },
+    {
+      "filepath": "008 z_Flashcards/Flashcard Category 1/Flashcard Guide.md"
+    }
+  ],
+  "searchDelay": 0,
+  "replaceNewTabs": true,
+  "newTabOnStart": false,
+  "closePreviousSessionTabs": false,
+  "omnisearch": false,
+  "showOmnisearchExcerpt": true
+}

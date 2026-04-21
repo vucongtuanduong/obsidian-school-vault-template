@@ -1,0 +1,455 @@
+{
+  "main": {
+    "id": "213aa92f5c535dea",
+    "type": "split",
+    "children": [
+      {
+        "id": "70035fe0ba33dff0",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ca57cbd78638eb7e",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "homepage.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "homepage"
+            }
+          },
+          {
+            "id": "ce4e0ed5e59f071b",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "kanban",
+              "state": {
+                "file": "2026 TO-DO/2026 TO-DO.md",
+                "kanbanViewState": {
+                  "kanban-plugin": "board",
+                  "list-collapse": [
+                    false,
+                    false,
+                    false,
+                    false,
+                    false
+                  ]
+                }
+              },
+              "pinned": true,
+              "icon": "lucide-ghost",
+              "title": "kanban"
+            }
+          },
+          {
+            "id": "4bc2e1517c569d49",
+            "type": "leaf",
+            "pinned": true,
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "006 z_daily notes/Mon, Apr 20th, 2026.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "pinned": true,
+              "icon": "lucide-file",
+              "title": "Mon, Apr 20th, 2026"
+            }
+          },
+          {
+            "id": "b08db14f9cc0732e",
+            "type": "leaf",
+            "state": {
+              "type": "kanban",
+              "state": {
+                "file": "z_archive/Archived To-Do.md",
+                "kanbanViewState": {
+                  "kanban-plugin": "board",
+                  "list-collapse": [
+                    false
+                  ]
+                }
+              },
+              "icon": "lucide-trello",
+              "title": "Archived To-Do"
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "2ed36aa979fd5950",
+    "type": "split",
+    "children": [
+      {
+        "id": "d83ab9379f7dd62c",
+        "type": "tabs",
+        "dimension": 75.30864197530865,
+        "children": [
+          {
+            "id": "95122b51310cdb4f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "dfa5c0600ee1eab6",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": true,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          }
+        ]
+      },
+      {
+        "id": "2ac3d043ef6d8599",
+        "type": "tabs",
+        "dimension": 24.691358024691358,
+        "children": [
+          {
+            "id": "e39523e991cdbab8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 251.5
+  },
+  "right": {
+    "id": "48b38e53da9eca58",
+    "type": "split",
+    "children": [
+      {
+        "id": "ab442f8619c6a243",
+        "type": "tabs",
+        "dimension": 32.86713286713287,
+        "children": [
+          {
+            "id": "c0197da3c4ef168a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "homepage.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of homepage"
+            }
+          },
+          {
+            "id": "89ade943ebf0a44a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "0557308c00da95a6",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "homepage.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for homepage"
+            }
+          },
+          {
+            "id": "e439fba2d4979e5f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "homepage.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from homepage"
+            }
+          },
+          {
+            "id": "ca2a51dce836ee0a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "b93bf40cb6b8e77a",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          },
+          {
+            "id": "06d00d32bd2da6e3",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "review-queue-list-view"
+            }
+          },
+          {
+            "id": "52edc9798511ce0b",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "review-queue-list-view"
+            }
+          },
+          {
+            "id": "0a1a7674affbe48c",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "SpacedRepIcon",
+              "title": "Notes Review Queue"
+            }
+          },
+          {
+            "id": "1609ae6d3623c6b1",
+            "type": "leaf",
+            "state": {
+              "type": "review-queue-list-view",
+              "state": {},
+              "icon": "SpacedRepIcon",
+              "title": "Notes Review Queue"
+            }
+          }
+        ],
+        "currentTab": 9
+      },
+      {
+        "id": "641f532091ac74f4",
+        "type": "tabs",
+        "dimension": 25.174825174825177,
+        "children": [
+          {
+            "id": "969908bae429a1bd",
+            "type": "leaf",
+            "state": {
+              "type": "reminder-list",
+              "state": {},
+              "icon": "clock",
+              "title": "Reminders"
+            }
+          }
+        ]
+      },
+      {
+        "id": "e170b6d0484dd5a9",
+        "type": "tabs",
+        "dimension": 41.95804195804196,
+        "children": [
+          {
+            "id": "60c0f66e1b6aec53",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "homepage.md",
+                "options": {
+                  "collapse-filter": true,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": true,
+                  "colorGroups": [],
+                  "collapse-display": true,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 0.3427135471629544,
+                  "close": true
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Graph of homepage"
+            }
+          },
+          {
+            "id": "cb149b71c94f9740",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 299.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "markdown-importer:Open format converter": false,
+      "audio-recorder:Start/stop recording": false,
+      "workspaces:Manage workspace layouts": false,
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "obsidian-kanban:Create new board": false,
+      "obsidian-full-calendar:Open Full Calendar": false,
+      "obsidian-spaced-repetition:Review flashcards": false
+    }
+  },
+  "active": "1609ae6d3623c6b1",
+  "lastOpenFiles": [
+    "04 Folder/04 Folder Note.md",
+    "z_archive/Archived To-Do.md",
+    "004 Folder/004 Folder Note.md",
+    "03 Folder/03 Folder Note.md",
+    "02 Folder/02 Folder Note.md",
+    "01 Folder/01 Folder Note.md",
+    "homepage.md",
+    "README.md",
+    "006 z_daily notes/Mon, Apr 20th, 2026.md",
+    "008 z_Flashcards/Flashcard Category 1/Flashcard Guide.md",
+    "2026 TO-DO/2026 TO-DO.md",
+    "Homepage explanation.md",
+    "09 z_templates/template - daily notes.md",
+    "09 z_templates/template - example.md",
+    "09 z_templates/template - OLC chapter.md",
+    "09 z_templates/template - Masterman's Vocab.md",
+    "09 z_templates/template - glossary entry.md",
+    "09 z_templates/template - table of contents.md",
+    "007 z_attachments/recordings/OLC3 CH37 Rec.webm",
+    "007 z_attachments/recordings/OLC3 CH35 Rec.webm",
+    "007 z_attachments/pdfs/Masterman 2 Complete.pdf",
+    "007 z_attachments/pdfs/2025Junett(V2).pdf",
+    "007 z_attachments/Coloured Sidebar Prefixes.png",
+    "z_technical/coloured sidebar.md",
+    "z_technical/dataview guide.md",
+    "z_technical/Tasks Plugin - Review and check your Statuses 2025-01-20 23-05-53.md",
+    "z_technical/sandbox.md",
+    "z_technical/page colour.md",
+    "z_technical/notebook recolouring.md",
+    "z_technical/ITS callout formatting.md",
+    "z_technical/infobox.md",
+    "03 English Language/Glossary/Untitled",
+    "03 English Language/Glossary/Semantics and Pragmatics",
+    "03 English Language/Glossary/Syntax",
+    "02 Latin/Translations/Cicero",
+    "01 Admin/Planner-2026 (VCE handbook).pdf",
+    "01 Folder",
+    "007 z_attachments/Tethered Capture Settings.png",
+    "005 PEGSTV and CSA/Weeks 9-10/Give Back Week poster.png",
+    "04 Literature/Rasin_presentation_-_Isi.png",
+    "007 z_attachments/Pasted image 20260128142411.png",
+    "007 z_attachments/result clause consecutive clause summary.jpg",
+    "007 z_attachments/deponent gerund.png",
+    "007 z_attachments/literature meme.jpg",
+    "007 z_attachments/genos and saitama opm doodles.jpeg",
+    "007 z_attachments/IMG_0170.jpg",
+    "z_archive/Yr10 Archive/Timeline of the Holocaust/Timeline of the Holocaust.canvas",
+    "04 History/WW2/Timeline of the Holocaust/Timeline of the Holocaust.canvas"
+  ]
+}
